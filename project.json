@@ -1,0 +1,30 @@
+{
+  "overview": "A premium Spotify-style music web app that searches YouTube, streams audio, manages playlists and favorites, supports offline downloads, and delivers smart autoplay recommendations — all with a dark, mobile-first UI.",
+  "features": [
+    "YouTube search with thumbnails, titles, channel names, and durations",
+    "Audio streaming with full-screen player (play/pause, seek, repeat, shuffle)",
+    "Bottom mini-player always visible while browsing",
+    "Smart autoplay — auto-queues similar songs based on artist, title, and genre",
+    "Up Next queue with drag-reorder support",
+    "Offline downloads stored locally for internet-free playback",
+    "Playlist creation and management",
+    "Favorites / Liked songs section",
+    "Recently Played and Trending sections",
+    "OS notification and lock-screen playback controls via Media Session API",
+    "Dark premium Spotify-style UI with smooth animations",
+    "Mobile-first responsive layout"
+  ],
+  "category": "music-entertainment",
+  "tags": [
+    "music",
+    "youtube",
+    "spotify",
+    "player",
+    "streaming",
+    "offline",
+    "playlists",
+    "dark-theme",
+    "mobile"
+  ],
+  "last_updated": "2026-05-08T16:14:11.046Z"
+}
